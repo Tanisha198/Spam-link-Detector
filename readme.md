@@ -28,7 +28,7 @@ A clean, responsive Streamlit web application designed to analyze SMS and WhatsA
 Follow these steps to run the application locally on your machine:
 
 ### 1. Clone the Repository
-```bash
+https://github.com/Tanisha198/Spam-link-Detector
 
 
 
